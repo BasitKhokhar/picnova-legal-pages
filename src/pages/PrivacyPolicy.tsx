@@ -89,17 +89,15 @@ const PrivacyPolicy = () => {
 
           <h3 className="legal-subsection-title">2.2 Device and Technical Information</h3>
           <p className="legal-text">
-            We automatically collect certain technical information when you access and use the App, including:
+            To provide core App functionality, we collect a limited amount of technical information:
           </p>
           <ul className="legal-list">
-            <li>Device type, model, manufacturer, and operating system version</li>
-            <li>Mobile network information, including carrier name and connection type (WiFi, cellular data)</li>
-            <li>App version, installation date, and update history</li>
-            <li>Screen resolution, display settings, and device orientation preferences</li>
-            <li>Device language and regional settings</li>
-            <li>Available storage space and memory allocation relevant to App performance</li>
-            <li>Push notification tokens (to deliver system and external notifications)</li>
+            <li>Push notification token: if you enable notifications, we generate and store a push notification token so we can deliver system and service-related notifications to your device</li>
+            <li>Network connectivity status: we detect whether your device is online or offline so the App can function correctly and inform you when a connection is unavailable. This is processed on your device and is not stored on our servers</li>
           </ul>
+          <p className="legal-text">
+            We do not collect your device model, manufacturer, operating system version, mobile carrier, IP address, advertising identifiers, screen resolution, language settings, or storage and memory statistics.
+          </p>
 
           <h3 className="legal-subsection-title">2.3 Account Information (Optional)</h3>
           <p className="legal-text">
