@@ -3,6 +3,8 @@ import LegalFooter from "@/components/LegalFooter";
 import { Sparkles, Wand2, Image, RotateCcw, Palette, Shield, Users, Rocket } from "lucide-react";
 
 const AboutApp = () => {
+  const lastUpdated = "June 2026";
+
   const tocItems = [
     { id: "introduction", label: "1. Introduction to PicNova" },
     { id: "mission", label: "2. Our Mission & Vision" },
@@ -11,10 +13,12 @@ const AboutApp = () => {
     { id: "gallery", label: "5. Gallery & Favourites" },
     { id: "how-it-works", label: "6. How PicNova Works" },
     { id: "responsible-ai", label: "7. Responsible AI Usage" },
-    { id: "target-users", label: "8. Who PicNova is For" },
-    { id: "privacy-commitment", label: "9. Privacy & Security Commitment" },
-    { id: "support", label: "10. Support & FAQs" },
-    { id: "contact", label: "11. Get in Touch" },
+    { id: "safety-first", label: "8. Safety First" },
+    { id: "target-users", label: "9. Who PicNova is For" },
+    { id: "privacy-commitment", label: "10. Privacy & Security Commitment" },
+    { id: "compliance", label: "11. Compliance" },
+    { id: "support", label: "12. Support & FAQs" },
+    { id: "contact", label: "13. Get in Touch & Developer Info" },
   ];
 
   return (
@@ -28,6 +32,7 @@ const AboutApp = () => {
           </div>
           <h1 className="legal-title">About PicNova</h1>
           <p className="legal-subtitle">AI-Powered Image Generation & Enhancement</p>
+          <p className="legal-subtitle text-sm text-muted-foreground mt-2">Last Updated: {lastUpdated}</p>
         </header>
 
         {/* Table of Contents */}
@@ -48,7 +53,7 @@ const AboutApp = () => {
         <section id="introduction" className="legal-section">
           <h2 className="legal-section-title">1. Introduction to PicNova</h2>
           <p className="legal-text">
-            Welcome to PicNova, a cutting-edge mobile application that harnesses the transformative power of artificial intelligence to revolutionize how you create, enhance, and interact with images. In an era where visual content drives communication, storytelling, and creative expression, PicNova emerges as your intelligent creative companion, making professional-quality image creation accessible to everyone.
+            PicNova is an AI-powered image generation app that turns your text prompts into stunning visuals using the Seedream 4.0 model. Built for creative users, PicNova includes a multi-layer safety system that screens every prompt before generation to ensure a safe and policy-compliant experience for all users.
           </p>
           <p className="legal-text">
             PicNova represents the convergence of advanced machine learning technology, intuitive design, and a deep understanding of creative needs. Whether you're a professional photographer seeking to streamline your workflow, a content creator looking for fresh visual assets, a business owner needing marketing imagery, or simply someone who loves exploring creative possibilities, PicNova provides the tools to bring your visual ideas to life.
@@ -57,7 +62,7 @@ const AboutApp = () => {
             Our application goes beyond simple filters and basic edits. We've integrated state-of-the-art AI models capable of understanding natural language prompts, analyzing complex image compositions, and generating or modifying visuals with remarkable precision and artistic sensitivity. The result is an app that feels less like a tool and more like a collaborative creative partner.
           </p>
           <p className="legal-text">
-            Available on the Google Play Store, PicNova has been designed from the ground up for the mobile experience. We understand that inspiration strikes anywhere—on the go, in meetings, during travel, or in the quiet moments of daily life. That's why we've optimized PicNova to deliver powerful AI capabilities in a fast, responsive, and user-friendly mobile interface that doesn't compromise on quality or functionality.
+            Available on the Google Play Store, PicNova (com.basitkhokhar.picnovaapp) has been designed from the ground up for the mobile experience. We understand that inspiration strikes anywhere—on the go, in meetings, during travel, or in the quiet moments of daily life. That's why we've optimized PicNova to deliver powerful AI capabilities in a fast, responsive, and user-friendly mobile interface that doesn't compromise on quality or functionality.
           </p>
         </section>
 
@@ -143,14 +148,18 @@ const AboutApp = () => {
             </div>
           </div>
 
-          <h3 className="legal-subsection-title">Additional Features</h3>
+          <h3 className="legal-subsection-title">Current Features</h3>
           <ul className="legal-list">
-            <li><strong>Background Removal & Replacement:</strong> Precisely extract subjects from their backgrounds using AI edge detection. Replace backgrounds with solid colors, custom images, or AI-generated scenes for product photography, portraits, or creative compositions</li>
-            <li><strong>Object Removal:</strong> Seamlessly erase unwanted objects, people, or elements from your photos. The AI intelligently reconstructs the underlying scene, producing natural-looking results without visible artifacts</li>
-            <li><strong>Face Enhancement:</strong> Improve portrait photography with AI tools that enhance facial features while maintaining natural appearance. Includes skin smoothing, blemish removal, and subtle improvements to lighting and color</li>
-            <li><strong>Resolution Upscaling:</strong> Increase image resolution without losing quality. Our super-resolution AI adds genuine detail and sharpness, making low-resolution images suitable for printing or high-DPI displays</li>
-            <li><strong>Batch Processing:</strong> Apply enhancements and transformations to multiple images simultaneously, saving time when working with large collections</li>
-            <li><strong>Smart Filters:</strong> AI-curated filter collections that adapt to image content, applying effects intelligently based on what's in the photo</li>
+            <li><strong>AI Image Generation:</strong> Create stunning visuals from text prompts using the Seedream 4.0 model</li>
+            <li><strong>Community Templates:</strong> Publish your generated images to the community and browse other users' templates</li>
+            <li><strong>Content Reporting System:</strong> Flag and report inappropriate content across multiple violation categories</li>
+            <li><strong>Customer Support Form:</strong> Submit support tickets directly within the app for personalized help</li>
+            <li><strong>Watermarked Output:</strong> A visible AI watermark is applied to generated images, and all outputs carry embedded metadata identifying them as AI-created</li>
+            <li><strong>Generation History:</strong> Track your history including prompt, model, resolution, and generation date</li>
+            <li><strong>Data Export:</strong> Download a copy of your data (account details, prompts, generation history, and usage) as a JSON file from within the app</li>
+            <li><strong>Delete Account:</strong> Permanently delete your account and personal data within 30 days</li>
+            <li><strong>Community Guidelines:</strong> Access the full content policy and community rules directly within the app</li>
+            <li><strong>Google Sign-In Support:</strong> Secure and quick authentication using your Google account</li>
           </ul>
         </section>
 
@@ -252,9 +261,23 @@ const AboutApp = () => {
           </div>
         </section>
 
-        {/* Section 8: Target Users */}
+        {/* Section 8: Safety First */}
+        <section id="safety-first" className="legal-section">
+          <h2 className="legal-section-title">8. Safety First</h2>
+          <p className="legal-text">
+            PicNova places user safety at the center of its operations, implementing a robust safety framework:
+          </p>
+          <ul className="legal-list">
+            <li>Every prompt is screened by our automated content safety filter.</li>
+            <li>Prohibited content is blocked before any image is created.</li>
+            <li>Users can report any image using the in-app Report button.</li>
+            <li>Community Guidelines are accessible directly within the app.</li>
+          </ul>
+        </section>
+
+        {/* Section 9: Target Users */}
         <section id="target-users" className="legal-section">
-          <h2 className="legal-section-title">8. Who PicNova is For</h2>
+          <h2 className="legal-section-title">9. Who PicNova is For</h2>
           <p className="legal-text">
             PicNova is designed to serve a diverse community of users with varying needs, skill levels, and creative objectives. Our features cater to both professionals and casual users, ensuring that everyone can find value in what we offer.
           </p>
@@ -327,9 +350,9 @@ const AboutApp = () => {
           </p>
         </section>
 
-        {/* Section 9: Privacy & Security */}
+        {/* Section 10: Privacy & Security */}
         <section id="privacy-commitment" className="legal-section">
-          <h2 className="legal-section-title">9. Privacy & Security Commitment</h2>
+          <h2 className="legal-section-title">10. Privacy & Security Commitment</h2>
           <p className="legal-text">
             Your trust is fundamental to our relationship with you. PicNova is built on a foundation of privacy-first principles and robust security practices. We understand that the images you create and share are personal, and we treat them with the respect they deserve.
           </p>
@@ -347,7 +370,7 @@ const AboutApp = () => {
             <li><strong>Encryption:</strong> All data transmission between your device and our servers uses TLS encryption. Stored data is encrypted at rest using industry-standard algorithms</li>
             <li><strong>Secure Infrastructure:</strong> Our cloud infrastructure is hosted with leading providers who maintain rigorous security certifications and physical protections</li>
             <li><strong>Access Controls:</strong> Strict internal policies limit who can access systems containing user data, with all access logged and monitored</li>
-            <li><strong>Regular Audits:</strong> We conduct regular security assessments, penetration testing, and code reviews to identify and address potential vulnerabilities</li>
+            <li><strong>Regular Audits:</strong> We conduct regular security assessments and code reviews to identify and address potential vulnerabilities</li>
             <li><strong>Automatic Deletion:</strong> Processed images are automatically deleted from our servers after a short retention period, minimizing exposure</li>
           </ul>
 
@@ -358,8 +381,17 @@ const AboutApp = () => {
           </div>
         </section>
 
+        {/* Section 11: Compliance */}
+        <section id="compliance" className="legal-section">
+          <h2 className="legal-section-title">11. Compliance</h2>
+          <p className="legal-text">
+            PicNova is built in full compliance with Google Play Developer Program Policies including the AI-Generated Content Policy, User-Generated Content Policy, and Deceptive Behavior Policy. All AI-generated images are clearly labeled. Content moderation is active at both frontend and backend levels.
+          </p>
+        </section>
+
+        {/* Section 12: Support & FAQs */}
         <section id="support" className="legal-section">
-          <h2 className="legal-section-title">10. Support & FAQs</h2>
+          <h2 className="legal-section-title">12. Support & FAQs</h2>
           <p className="legal-text">
             We are here to help you get the most out of PicNova. Our comprehensive support system includes:
           </p>
@@ -369,12 +401,22 @@ const AboutApp = () => {
           </ul>
         </section>
 
-        {/* Section 11: Contact */}
+        {/* Section 13: Get in Touch */}
         <section id="contact" className="legal-section">
-          <h2 className="legal-section-title">11. Get in Touch</h2>
+          <h2 className="legal-section-title">13. Get in Touch & Developer Info</h2>
           <p className="legal-text">
             We value our relationship with every PicNova user and welcome your feedback, questions, and ideas. There are several ways to connect with us:
           </p>
+
+          <h3 className="legal-subsection-title">Developer & Application Information</h3>
+          <ul className="legal-list">
+            <li><strong>Developer:</strong> CoderzPark Technologies</li>
+            <li><strong>App Package:</strong> com.basitkhokhar.picnovaapp</li>
+            <li><strong>Platform:</strong> Android (Google Play Store)</li>
+            <li><strong>AI Model:</strong> Seedream 4.0</li>
+            <li><strong>Last Updated:</strong> June 2026</li>
+            <li><strong>Support Email:</strong> basit@coderzpark.com</li>
+          </ul>
 
           <h3 className="legal-subsection-title">Support & Inquiries</h3>
           <ul className="legal-list">

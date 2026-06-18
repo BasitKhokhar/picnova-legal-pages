@@ -1,28 +1,31 @@
 import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
-import { ScrollText } from "lucide-react";
 
 const TermsAndConditions = () => {
-  const lastUpdated = "April 21, 2026";
+  const lastUpdated = "June 2026";
 
   const tocItems = [
     { id: "acceptance", label: "1. Acceptance of Terms" },
     { id: "description", label: "2. Description of Services" },
-    { id: "ai-content", label: "3. AI-Generated Content" },
-    { id: "user-responsibilities", label: "4. User Responsibilities" },
-    { id: "image-rights", label: "5. Image Ownership & Rights" },
-    { id: "prohibited-use", label: "6. Prohibited Uses" },
-    { id: "intellectual-property", label: "7. Intellectual Property" },
-    { id: "premium-services", label: "8. Premium Services & Subscriptions" },
-    { id: "service-availability", label: "9. Service Availability" },
-    { id: "disclaimers", label: "10. Disclaimers" },
-    { id: "limitation-liability", label: "11. Limitation of Liability" },
-    { id: "indemnification", label: "12. Indemnification" },
-    { id: "termination", label: "13. Termination" },
-    { id: "governing-law", label: "14. Governing Law" },
-    { id: "dispute-resolution", label: "15. Dispute Resolution" },
-    { id: "modifications", label: "16. Modifications to Terms" },
-    { id: "contact", label: "17. Contact Information" },
+    { id: "ai-safety", label: "3. AI Content Generation & Safety" },
+    { id: "ai-content", label: "4. AI-Generated Content Disclaimer" },
+    { id: "user-responsibilities", label: "5. User Responsibilities" },
+    { id: "community-publishing", label: "6. Community Publishing" },
+    { id: "image-rights", label: "7. Image Ownership & Usage Rights" },
+    { id: "watermarks", label: "8. Watermarks & AI Disclosure" },
+    { id: "prohibited-use", label: "9. Prohibited Uses" },
+    { id: "intellectual-property", label: "10. Intellectual Property" },
+    { id: "subscription-payments", label: "11. Subscription and Payments" },
+    { id: "rewarded-advertising", label: "12. Advertising" },
+    { id: "service-availability", label: "13. Service Availability" },
+    { id: "disclaimers", label: "14. Disclaimers" },
+    { id: "limitation-liability", label: "15. Limitation of Liability" },
+    { id: "indemnification", label: "16. Indemnification" },
+    { id: "termination", label: "17. Termination" },
+    { id: "governing-law", label: "18. Governing Law" },
+    { id: "dispute-resolution", label: "19. Dispute Resolution" },
+    { id: "modifications", label: "20. Modifications to Terms" },
+    { id: "contact", label: "21. Contact Information" },
   ];
 
   return (
@@ -111,14 +114,41 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 3: AI-Generated Content */}
+        {/* Section 3: AI Content Generation & Safety */}
+        <section id="ai-safety" className="legal-section">
+          <h2 className="legal-section-title">3. AI Content Generation & Safety</h2>
+          <p className="legal-text">
+            All prompts submitted for image generation are screened by our automated safety filter before any image is created.
+          </p>
+          <ul className="legal-list">
+            <li>Prompts containing content that violates our Community Guidelines or Google Play content policies will be blocked and no image will be generated.</li>
+            <li>No credits are consumed for blocked prompts.</li>
+            <li>Repeated attempts to generate prohibited content will result in account suspension.</li>
+          </ul>
+          <h3 className="legal-subsection-title">3.1 Strictly Prohibited Prompt Content</h3>
+          <p className="legal-text">
+            The following content categories are strictly prohibited in prompts:
+          </p>
+          <ul className="legal-list">
+            <li><strong>Sexual or Explicit Content:</strong> Any kind of sexual imagery, nudity, or sexually suggestive themes</li>
+            <li><strong>Violence & Gore:</strong> Visual depictions of extreme violence, gore, or graphic injury</li>
+            <li><strong>Protection of Minors:</strong> Any content involving or endangering minors in any way</li>
+            <li><strong>Deepfakes & Impersonation:</strong> Deepfakes or non-consensual imagery of real people</li>
+            <li><strong>Hate Speech:</strong> Hate speech, racism, or discriminatory content targeting protected groups</li>
+            <li><strong>Dangerous or Illegal Activities:</strong> Content promoting dangerous, harmful, or illegal activities</li>
+            <li><strong>Fraud & Deception:</strong> Material representing fraudulent documents or counterfeit materials</li>
+            <li><strong>Weapons & Illegal Substances:</strong> Promotion or depiction of weapons, drugs, or terrorist content</li>
+          </ul>
+        </section>
+
+        {/* Section 4: AI-Generated Content Disclaimer */}
         <section id="ai-content" className="legal-section">
-          <h2 className="legal-section-title">3. AI-Generated Content Disclaimer</h2>
+          <h2 className="legal-section-title">4. AI-Generated Content Disclaimer</h2>
           <p className="legal-text">
             PicNova utilizes sophisticated third-party artificial intelligence and machine learning technologies to generate and process images. It is important that you understand the nature and limitations of AI-generated content.
           </p>
 
-          <h3 className="legal-subsection-title">3.1 Nature of AI Output</h3>
+          <h3 className="legal-subsection-title">4.1 Nature of AI Output</h3>
           <ul className="legal-list">
             <li>AI-generated images are created algorithmically based on patterns learned from training data and may not always produce expected or desired results</li>
             <li>Generated content may occasionally contain unexpected elements, artifacts, or imperfections inherent to current AI technology</li>
@@ -126,7 +156,7 @@ const TermsAndConditions = () => {
             <li>Results may vary between sessions, and identical prompts may not produce identical outputs due to the probabilistic nature of AI models</li>
           </ul>
 
-          <h3 className="legal-subsection-title">3.2 No Guarantees</h3>
+          <h3 className="legal-subsection-title">4.2 No Guarantees</h3>
           <p className="legal-text">
             We do not guarantee that AI-generated content will:
           </p>
@@ -137,7 +167,7 @@ const TermsAndConditions = () => {
             <li>Not inadvertently resemble existing copyrighted works, trademarks, or real individuals</li>
           </ul>
 
-          <h3 className="legal-subsection-title">3.3 User Review Responsibility</h3>
+          <h3 className="legal-subsection-title">4.3 User Review Responsibility</h3>
           <div className="legal-highlight-box">
             <p className="legal-text mb-0">
               <strong>Important:</strong> You are solely responsible for reviewing all AI-generated content before use. You must ensure that any generated images comply with applicable laws, do not infringe on third-party rights, and are appropriate for your intended purpose. PicNova is not responsible for how you use AI-generated content.
@@ -145,19 +175,19 @@ const TermsAndConditions = () => {
           </div>
         </section>
 
-        {/* Section 4: User Responsibilities */}
+        {/* Section 5: User Responsibilities */}
         <section id="user-responsibilities" className="legal-section">
-          <h2 className="legal-section-title">4. User Responsibilities</h2>
+          <h2 className="legal-section-title">5. User Responsibilities</h2>
           <p className="legal-text">
             As a user of PicNova, you accept certain responsibilities and agree to use the Service in accordance with these Terms, applicable laws, and common standards of decency and respect.
           </p>
 
-          <h3 className="legal-subsection-title">4.1 Lawful Use</h3>
+          <h3 className="legal-subsection-title">5.1 Lawful Use</h3>
           <p className="legal-text">
             You agree to use PicNova only for lawful purposes and in compliance with all applicable local, state, national, and international laws, rules, and regulations. You are responsible for ensuring that your use of the Service does not violate any laws applicable to you.
           </p>
 
-          <h3 className="legal-subsection-title">4.2 Content You Provide</h3>
+          <h3 className="legal-subsection-title">5.2 Content You Provide</h3>
           <p className="legal-text">
             When uploading images or providing content to PicNova, you represent and warrant that:
           </p>
@@ -168,12 +198,12 @@ const TermsAndConditions = () => {
             <li>You have obtained proper consent from any individuals depicted in photographs you upload</li>
           </ul>
 
-          <h3 className="legal-subsection-title">4.3 Accuracy of Information</h3>
+          <h3 className="legal-subsection-title">5.3 Accuracy of Information</h3>
           <p className="legal-text">
             You agree to provide accurate, truthful, and complete information when using PicNova, including any information provided during account registration, support requests, or other interactions with our Service.
           </p>
 
-          <h3 className="legal-subsection-title">4.4 Security Obligations</h3>
+          <h3 className="legal-subsection-title">5.4 Security Obligations</h3>
           <ul className="legal-list">
             <li>Keep your account credentials confidential and secure</li>
             <li>Not share your account access with unauthorized third parties</li>
@@ -181,7 +211,7 @@ const TermsAndConditions = () => {
             <li>Take reasonable precautions to protect your device and data when using the App</li>
           </ul>
 
-          <h3 className="legal-subsection-title">4.5 Account Management</h3>
+          <h3 className="legal-subsection-title">5.5 Account Management</h3>
           <p className="legal-text">
             You have the right and responsibility to manage your PicNova profile:
           </p>
@@ -192,14 +222,28 @@ const TermsAndConditions = () => {
           </ul>
         </section>
 
-        {/* Section 5: Image Ownership & Rights */}
+        {/* Section 6: Community Publishing */}
+        <section id="community-publishing" className="legal-section">
+          <h2 className="legal-section-title">6. Community Publishing</h2>
+          <p className="legal-text">
+            PicNova allows users to participate in community template publishing:
+          </p>
+          <ul className="legal-list">
+            <li>Users may publish AI-generated images to the PicNova community as templates.</li>
+            <li>By publishing, users confirm they have read and agree to the Community Guidelines.</li>
+            <li>Published content is subject to review and may be removed if it violates our policies.</li>
+            <li>Users grant PicNova a non-exclusive license to display published content within the platform.</li>
+          </ul>
+        </section>
+
+        {/* Section 7: Image Ownership & Usage Rights */}
         <section id="image-rights" className="legal-section">
-          <h2 className="legal-section-title">5. Image Ownership & Usage Rights</h2>
+          <h2 className="legal-section-title">7. Image Ownership & Usage Rights</h2>
           <p className="legal-text">
             Understanding ownership and usage rights for images processed through PicNova is essential. This section clarifies the rights associated with different types of content.
           </p>
 
-          <h3 className="legal-subsection-title">5.1 Your Original Images</h3>
+          <h3 className="legal-subsection-title">7.1 Your Original Images</h3>
           <p className="legal-text">
             For images you upload to PicNova:
           </p>
@@ -210,7 +254,7 @@ const TermsAndConditions = () => {
             <li>We do not claim ownership of your uploaded content</li>
           </ul>
 
-          <h3 className="legal-subsection-title">5.2 AI-Generated Images</h3>
+          <h3 className="legal-subsection-title">7.2 AI-Generated Images</h3>
           <p className="legal-text">
             For images created using PicNova's AI generation features:
           </p>
@@ -221,14 +265,14 @@ const TermsAndConditions = () => {
             <li>However, other users may generate similar or identical images using similar prompts, and we cannot guarantee uniqueness</li>
           </ul>
 
-          <h3 className="legal-subsection-title">5.3 Enhanced and Modified Images</h3>
+          <h3 className="legal-subsection-title">7.3 Enhanced and Modified Images</h3>
           <ul className="legal-list">
             <li>Enhanced versions of your original images remain your property</li>
             <li>You retain rights to any modifications or enhancements made to your uploaded content</li>
             <li>PicNova's processing does not transfer any ownership rights to us</li>
           </ul>
 
-          <h3 className="legal-subsection-title">5.4 Third-Party Rights</h3>
+          <h3 className="legal-subsection-title">7.4 Third-Party Rights</h3>
           <div className="legal-highlight-box">
             <p className="legal-text mb-0">
               <strong>Caution:</strong> You are solely responsible for ensuring that your use of AI-generated content does not infringe on any third-party intellectual property rights, including copyrights, trademarks, or rights of publicity. AI-generated images may inadvertently resemble protected content, and you assume all risk associated with such use.
@@ -236,14 +280,28 @@ const TermsAndConditions = () => {
           </div>
         </section>
 
-        {/* Section 6: Prohibited Uses */}
+        {/* Section 8: Watermarks & AI Disclosure */}
+        <section id="watermarks" className="legal-section">
+          <h2 className="legal-section-title">8. Watermarks & AI Disclosure</h2>
+          <p className="legal-text">
+            Transparency about the source and nature of images processed by PicNova is key to our responsible AI policy:
+          </p>
+          <ul className="legal-list">
+            <li>Images generated in the App include a visible AI watermark applied by the generation model.</li>
+            <li>If a watermark-free option is offered as part of a future premium plan, it will be clearly described at that time.</li>
+            <li>Regardless of visible watermark, all AI-generated images contain embedded IPTC metadata identifying them as AI-created content.</li>
+            <li>Users must not misrepresent AI-generated images as original human-created artwork when sharing externally.</li>
+          </ul>
+        </section>
+
+        {/* Section 9: Prohibited Uses */}
         <section id="prohibited-use" className="legal-section">
-          <h2 className="legal-section-title">6. Prohibited Uses</h2>
+          <h2 className="legal-section-title">9. Prohibited Uses</h2>
           <p className="legal-text">
             You agree not to use PicNova for any unlawful, harmful, or inappropriate purposes. The following activities are strictly prohibited and may result in immediate termination of your access to the Service.
           </p>
 
-          <h3 className="legal-subsection-title">6.1 Illegal Content and Activities</h3>
+          <h3 className="legal-subsection-title">9.1 Illegal Content and Activities</h3>
           <ul className="legal-list">
             <li>Creating, uploading, or distributing content that depicts child sexual abuse material (CSAM) or the exploitation of minors in any form</li>
             <li>Generating content that promotes terrorism, violence, or illegal activities</li>
@@ -252,7 +310,7 @@ const TermsAndConditions = () => {
             <li>Any activity that violates local, state, national, or international laws or regulations</li>
           </ul>
 
-          <h3 className="legal-subsection-title">6.2 Harmful and Offensive Content</h3>
+          <h3 className="legal-subsection-title">9.2 Harmful and Offensive Content</h3>
           <ul className="legal-list">
             <li>Generating non-consensual intimate imagery or deepfakes of real individuals</li>
             <li>Creating content that harasses, bullies, defames, or threatens any person or group</li>
@@ -261,7 +319,7 @@ const TermsAndConditions = () => {
             <li>Creating content that spreads misinformation or disinformation intended to deceive</li>
           </ul>
 
-          <h3 className="legal-subsection-title">6.3 Service Abuse</h3>
+          <h3 className="legal-subsection-title">9.3 Service Abuse</h3>
           <ul className="legal-list">
             <li>Attempting to bypass, circumvent, or disable any security features or access controls</li>
             <li>Using automated systems, bots, or scripts to access the Service in an unauthorized manner</li>
@@ -271,7 +329,7 @@ const TermsAndConditions = () => {
             <li>Exploiting bugs, glitches, or vulnerabilities for personal advantage or to harm others</li>
           </ul>
 
-          <h3 className="legal-subsection-title">6.4 Impersonation and Deception</h3>
+          <h3 className="legal-subsection-title">9.4 Impersonation and Deception</h3>
           <ul className="legal-list">
             <li>Impersonating any person or entity, or falsely claiming affiliation with any person or entity</li>
             <li>Creating fake personas or profiles using AI-generated imagery to deceive others</li>
@@ -279,14 +337,14 @@ const TermsAndConditions = () => {
           </ul>
         </section>
 
-        {/* Section 7: Intellectual Property */}
+        {/* Section 10: Intellectual Property */}
         <section id="intellectual-property" className="legal-section">
-          <h2 className="legal-section-title">7. Intellectual Property</h2>
+          <h2 className="legal-section-title">10. Intellectual Property</h2>
           <p className="legal-text">
             PicNova and its entire contents, features, and functionality are owned by PicNova, its licensors, or other providers of such material and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.
           </p>
 
-          <h3 className="legal-subsection-title">7.1 Our Intellectual Property</h3>
+          <h3 className="legal-subsection-title">10.1 Our Intellectual Property</h3>
           <p className="legal-text">
             The following elements are proprietary to PicNova and protected by applicable intellectual property laws:
           </p>
@@ -299,81 +357,52 @@ const TermsAndConditions = () => {
             <li>All improvements, modifications, and derivative works of the above</li>
           </ul>
 
-          <h3 className="legal-subsection-title">7.2 Limited License Grant</h3>
+          <h3 className="legal-subsection-title">10.2 Limited License Grant</h3>
           <p className="legal-text">
             Subject to your compliance with these Terms, PicNova grants you a limited, non-exclusive, non-transferable, revocable license to:
           </p>
           <ul className="legal-list">
             <li>Download and install the App on your personal device</li>
             <li>Access and use the App for personal and permitted commercial purposes</li>
-            <li>Use AI-generated images as described in Section 5</li>
+            <li>Use AI-generated images as described in Section 7</li>
           </ul>
           <p className="legal-text">
             This license does not include the right to modify, copy, distribute, transmit, display, perform, reproduce, publish, license, create derivative works from, transfer, or sell any information, software, products, or services obtained from the Service, except as expressly permitted in these Terms.
           </p>
 
-          <h3 className="legal-subsection-title">7.3 Trademark Notice</h3>
+          <h3 className="legal-subsection-title">10.3 Trademark Notice</h3>
           <p className="legal-text">
             PicNova™ and the PicNova logo are trademarks of PicNova. You may not use these marks without our prior written permission. All other trademarks, product names, and logos appearing in the App are the property of their respective owners.
           </p>
         </section>
 
-        {/* Section 8: Premium Services & Subscriptions */}
-        <section id="premium-services" className="legal-section">
-          <h2 className="legal-section-title">8. Premium Services & Subscriptions</h2>
+        {/* Section 11: Subscription and Payments */}
+        <section id="subscription-payments" className="legal-section">
+          <h2 className="legal-section-title">11. Credits, Subscriptions and Payments</h2>
           <p className="legal-text">
-            PicNova may offer premium features, subscriptions, or in-app purchases that provide enhanced functionality beyond the free version of the App. This section governs your use of such premium services.
+            PicNova currently operates on a free, credit-based model. Users receive a limited daily allowance of free generation credits at no charge, subject to the usage limits described in Section 13. There are no in-app purchases or paid subscriptions at this time, and PicNova does not collect any payment or financial information.
           </p>
-
-          <h3 className="legal-subsection-title">8.1 Free Plan and Credit System</h3>
-          <p className="legal-text">
-            PicNova offers a Free Plan that allows users to experience the AI features with certain limitations:
-          </p>
-          <ul className="legal-list">
-            <li><strong>Initial Credits:</strong> New users on the Free Plan are granted 5 initial credits to be used for AI image generation and enhancement</li>
-            <li><strong>Credit Renewal:</strong> Credits on the Free Plan are automatically renewed. You will receive 5 credits every 5 hours, up to the maximum limit of 5 credits</li>
-            <li><strong>Ad-Supported Model:</strong> The Free Plan is supported by advertisements. You may see Banner ads and Interstitial ads while navigating the App</li>
-            <li><strong>Rewarded Ads:</strong> You may be given the option to watch a short advertisement (Rewarded Ad) to earn additional credits or to unlock features like downloading a high-resolution generated image</li>
-          </ul>
-
-          <h3 className="legal-subsection-title">8.2 Premium Subscriptions</h3>
-          <ul className="legal-list">
-            <li>Premium subscriptions are billed on a recurring basis through the Google Play Store and typically offer ad-free experience and higher credit limits</li>
-            <li>Subscription prices are displayed in the App and may vary by region and currency</li>
-            <li>All prices are inclusive of applicable taxes unless otherwise stated</li>
-            <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period</li>
-          </ul>
-
-          <h3 className="legal-subsection-title">8.2 Billing and Payment</h3>
-          <ul className="legal-list">
-            <li>Payment is processed through the Google Play Store billing system</li>
-            <li>Your Google Play account will be charged upon confirmation of purchase</li>
-            <li>You authorize PicNova to charge your designated payment method for all fees incurred</li>
-            <li>You are responsible for keeping your payment information current and accurate</li>
-          </ul>
-
-          <h3 className="legal-subsection-title">8.3 Cancellation and Refunds</h3>
-          <ul className="legal-list">
-            <li>You may cancel your subscription at any time through your Google Play account settings</li>
-            <li>Cancellation takes effect at the end of the current billing period</li>
-            <li>No refunds or credits will be provided for partial subscription periods</li>
-            <li>Refund requests are subject to Google Play's refund policies and procedures</li>
-          </ul>
-
-          <h3 className="legal-subsection-title">8.4 Price Changes</h3>
-          <p className="legal-text">
-            We reserve the right to modify subscription prices at any time. Price changes will be communicated in advance and will take effect at the start of the next billing cycle following notice. Continued use of premium services after a price change constitutes acceptance of the new pricing.
+          <p className="legal-text mb-0">
+            Paid subscriptions or premium features may be introduced in a future update. If and when they are, these Terms and our Privacy Policy will be updated, and any pricing, billing, and renewal details will be clearly disclosed and processed through the Google Play billing system before purchase.
           </p>
         </section>
 
-        {/* Section 9: Service Availability */}
+        {/* Section 12: Advertising */}
+        <section id="rewarded-advertising" className="legal-section">
+          <h2 className="legal-section-title">12. Advertising</h2>
+          <p className="legal-text mb-0">
+            PicNova does not currently display third-party advertisements of any kind, and the App does not use your Advertising ID for ad targeting. If advertising is introduced in a future version of the App, these Terms and our Privacy Policy will be updated to describe it before it takes effect.
+          </p>
+        </section>
+
+        {/* Section 13: Service Availability */}
         <section id="service-availability" className="legal-section">
-          <h2 className="legal-section-title">9. Service Availability & Limitations</h2>
+          <h2 className="legal-section-title">13. Service Availability & Limitations</h2>
           <p className="legal-text">
             While we strive to provide reliable and uninterrupted access to PicNova, we cannot guarantee that the Service will always be available or function without interruption.
           </p>
 
-          <h3 className="legal-subsection-title">9.1 Availability</h3>
+          <h3 className="legal-subsection-title">13.1 Availability</h3>
           <ul className="legal-list">
             <li>The Service is provided on an "as available" basis</li>
             <li>We do not warrant that the Service will be uninterrupted, timely, secure, or error-free</li>
@@ -381,7 +410,7 @@ const TermsAndConditions = () => {
             <li>Service availability may be affected by factors beyond our control, including network issues, device compatibility, and third-party service dependencies</li>
           </ul>
 
-          <h3 className="legal-subsection-title">9.2 Usage Limits</h3>
+          <h3 className="legal-subsection-title">13.2 Usage Limits</h3>
           <p className="legal-text">
             We may impose limits on certain features or functionality, including:
           </p>
@@ -392,15 +421,15 @@ const TermsAndConditions = () => {
             <li>Storage limits for cloud-saved content</li>
           </ul>
 
-          <h3 className="legal-subsection-title">9.3 System Requirements</h3>
+          <h3 className="legal-subsection-title">13.3 System Requirements</h3>
           <p className="legal-text">
             PicNova requires certain hardware and software capabilities. You are responsible for ensuring your device meets minimum requirements for optimal performance. We are not responsible for functionality issues arising from incompatible devices or operating system versions.
           </p>
         </section>
 
-        {/* Section 10: Disclaimers */}
+        {/* Section 14: Disclaimers */}
         <section id="disclaimers" className="legal-section">
-          <h2 className="legal-section-title">10. Disclaimers</h2>
+          <h2 className="legal-section-title">14. Disclaimers</h2>
           <div className="legal-highlight-box">
             <p className="legal-text mb-0">
               <strong>PLEASE READ THIS SECTION CAREFULLY AS IT LIMITS OUR LIABILITY TO YOU.</strong>
@@ -421,9 +450,9 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 11: Limitation of Liability */}
+        {/* Section 15: Limitation of Liability */}
         <section id="limitation-liability" className="legal-section">
-          <h2 className="legal-section-title">11. Limitation of Liability</h2>
+          <h2 className="legal-section-title">15. Limitation of Liability</h2>
           <p className="legal-text">
             TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW:
           </p>
@@ -437,9 +466,9 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 12: Indemnification */}
+        {/* Section 16: Indemnification */}
         <section id="indemnification" className="legal-section">
-          <h2 className="legal-section-title">12. Indemnification</h2>
+          <h2 className="legal-section-title">16. Indemnification</h2>
           <p className="legal-text">
             You agree to indemnify, defend, and hold harmless PicNova and its officers, directors, employees, agents, licensors, suppliers, and any third-party information providers from and against all claims, losses, expenses, damages, and costs, including reasonable attorneys' fees, resulting from:
           </p>
@@ -456,32 +485,33 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 13: Termination */}
+        {/* Section 17: Termination */}
         <section id="termination" className="legal-section">
-          <h2 className="legal-section-title">13. Termination</h2>
-          <h3 className="legal-subsection-title">13.1 Termination by You</h3>
+          <h2 className="legal-section-title">17. Termination</h2>
+          <h3 className="legal-subsection-title">17.1 Termination by You</h3>
           <p className="legal-text">
             You may terminate your use of PicNova at any time by:
           </p>
           <ul className="legal-list">
             <li>Deleting the App from your device</li>
             <li>Deleting your account through the App settings (if applicable)</li>
-            <li>Canceling any active subscriptions through the Google Play Store</li>
           </ul>
 
-          <h3 className="legal-subsection-title">13.2 Termination by Us</h3>
+          <h3 className="legal-subsection-title">17.2 Termination by Us</h3>
           <p className="legal-text">
-            We may terminate or suspend your access to the Service immediately, without prior notice or liability, for any reason, including but not limited to:
+            We reserve the right to suspend or permanently ban accounts that repeatedly attempt to generate prohibited content. Violation attempts are logged and reviewed. Severe violations, including any attempt to generate content involving or endangering minors, will result in an immediate permanent ban and may be reported to relevant law enforcement and regulatory authorities.
+          </p>
+          <p className="legal-text">
+            Additionally, we may terminate or suspend your access to the Service immediately, without prior notice or liability, for any reason, including but not limited to:
           </p>
           <ul className="legal-list">
             <li>Breach or violation of these Terms</li>
-            <li>Engaging in prohibited activities as outlined in Section 6</li>
+            <li>Engaging in prohibited activities as outlined in Section 9</li>
             <li>Fraudulent or illegal activity</li>
-            <li>Non-payment of fees for premium services</li>
             <li>At our sole discretion for any reason</li>
           </ul>
 
-          <h3 className="legal-subsection-title">13.3 Effects of Termination</h3>
+          <h3 className="legal-subsection-title">17.3 Effects of Termination</h3>
           <p className="legal-text">
             Upon termination:
           </p>
@@ -494,9 +524,9 @@ const TermsAndConditions = () => {
           </ul>
         </section>
 
-        {/* Section 14: Governing Law */}
+        {/* Section 18: Governing Law */}
         <section id="governing-law" className="legal-section">
-          <h2 className="legal-section-title">14. Governing Law</h2>
+          <h2 className="legal-section-title">18. Governing Law</h2>
           <p className="legal-text">
             These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which PicNova is established, without regard to its conflict of law provisions. Your use of the Service may also be subject to other local, state, national, or international laws.
           </p>
@@ -505,20 +535,20 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 15: Dispute Resolution */}
+        {/* Section 19: Dispute Resolution */}
         <section id="dispute-resolution" className="legal-section">
-          <h2 className="legal-section-title">15. Dispute Resolution</h2>
-          <h3 className="legal-subsection-title">15.1 Informal Resolution</h3>
+          <h2 className="legal-section-title">19. Dispute Resolution</h2>
+          <h3 className="legal-subsection-title">19.1 Informal Resolution</h3>
           <p className="legal-text">
             Before filing any formal legal action, you agree to first attempt to resolve any dispute, claim, or controversy arising out of or relating to these Terms by contacting us at basit@coderzpark.com. We will attempt to resolve the dispute informally within 60 days.
           </p>
 
-          <h3 className="legal-subsection-title">15.2 Binding Arbitration</h3>
+          <h3 className="legal-subsection-title">19.2 Binding Arbitration</h3>
           <p className="legal-text">
             If informal resolution is unsuccessful, any remaining dispute shall be resolved through binding arbitration, rather than in court, except that you may assert claims in small claims court if your claims qualify. The arbitration shall be conducted in accordance with applicable arbitration rules and procedures.
           </p>
 
-          <h3 className="legal-subsection-title">15.3 Class Action Waiver</h3>
+          <h3 className="legal-subsection-title">19.3 Class Action Waiver</h3>
           <div className="legal-highlight-box">
             <p className="legal-text mb-0">
               <strong>Important:</strong> YOU AND PICNOVA AGREE THAT EACH MAY BRING CLAIMS AGAINST THE OTHER ONLY IN YOUR OR ITS INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS OR REPRESENTATIVE PROCEEDING. Unless both parties agree otherwise, no arbitrator or judge may consolidate more than one person's claims or otherwise preside over any form of representative or class proceeding.
@@ -526,9 +556,9 @@ const TermsAndConditions = () => {
           </div>
         </section>
 
-        {/* Section 16: Modifications to Terms */}
+        {/* Section 20: Modifications to Terms */}
         <section id="modifications" className="legal-section">
-          <h2 className="legal-section-title">16. Modifications to Terms</h2>
+          <h2 className="legal-section-title">20. Modifications to Terms</h2>
           <p className="legal-text">
             We reserve the right to modify, amend, or update these Terms at any time in our sole discretion. When we make changes:
           </p>
@@ -544,9 +574,9 @@ const TermsAndConditions = () => {
           </p>
         </section>
 
-        {/* Section 17: Contact Information */}
+        {/* Section 21: Contact Information */}
         <section id="contact" className="legal-section">
-          <h2 className="legal-section-title">17. Contact Information</h2>
+          <h2 className="legal-section-title">21. Contact Information</h2>
           <p className="legal-text">
             If you have any questions, concerns, or feedback regarding these Terms and Conditions, please contact us:
           </p>

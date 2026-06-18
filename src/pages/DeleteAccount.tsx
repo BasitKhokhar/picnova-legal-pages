@@ -2,7 +2,7 @@ import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
 
 const DeleteAccount = () => {
-  const lastUpdated = "April 21, 2026";
+  const lastUpdated = "June 2026";
   const tocItems = [
     { id: "introduction", label: "1. Introduction" },
     { id: "how-to-delete", label: "2. How to Delete Your Account" },
@@ -127,6 +127,11 @@ const DeleteAccount = () => {
           <ul className="legal-list">
             <li>Deleted images are permanently removed from our systems within <strong>24–48 hours</strong>.</li>
           </ul>
+
+          <h3 className="legal-subsection-title mt-4">Export your data:</h3>
+          <p className="legal-text">
+            Before deleting your account, you can download a copy of your data directly from the App via <strong>Settings &gt; Privacy Controls &gt; Download a copy of your data</strong>. Your data is exported as a structured JSON file (account details, prompts, generation history, and usage data) and saved directly to your device.
+          </p>
         </section>
 
         {/* Section 6: Contact Support */}
