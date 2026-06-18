@@ -123,7 +123,6 @@ const PrivacyPolicy = () => {
             <li>Email correspondence and support ticket communications</li>
             <li>Feedback, suggestions, and feature requests you submit</li>
             <li>Bug reports and technical issue descriptions</li>
-            <li>Survey responses and user research participation data, if you choose to participate</li>
           </ul>
 
           <h3 className="legal-subsection-title">2.5 Additional Application Data</h3>
@@ -146,7 +145,7 @@ const PrivacyPolicy = () => {
           </p>
           <ul className="legal-list">
             <li>We collect and store every prompt entered by users for safety review and content moderation purposes.</li>
-            <li>Prompts that are flagged by our safety filter are logged in our database, including the flagged terms, violation category, user ID, timestamp, and IP address.</li>
+            <li>Prompts that are flagged by our safety filter are logged in our database, including the flagged terms, violation category, user ID, and timestamp.</li>
             <li>This data is retained for safety audit purposes and may be reviewed by our moderation team.</li>
             <li>Clean prompts (not flagged) are stored with the generated image record for generation history purposes.</li>
           </ul>
