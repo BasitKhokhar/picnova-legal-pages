@@ -2,7 +2,7 @@ import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
 
 const PrivacyPolicy = () => {
-  const lastUpdated = "June 2026";
+  const lastUpdated = "August 2026";
 
   const tocItems = [
     { id: "introduction", label: "1. Introduction" },

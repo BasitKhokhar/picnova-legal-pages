@@ -3,7 +3,7 @@ import LegalFooter from "@/components/LegalFooter";
 import { Sparkles, Wand2, Image, RotateCcw, Palette, Shield, Users, Rocket } from "lucide-react";
 
 const AboutApp = () => {
-  const lastUpdated = "June 2026";
+  const lastUpdated = "August 2026";
 
   const tocItems = [
     { id: "introduction", label: "1. Introduction to PicNova" },
@@ -414,7 +414,7 @@ const AboutApp = () => {
             <li><strong>App Package:</strong> com.basitkhokhar.picnovaapp</li>
             <li><strong>Platform:</strong> Android (Google Play Store)</li>
             <li><strong>AI Model:</strong> Seedream 4.0</li>
-            <li><strong>Last Updated:</strong> June 2026</li>
+            <li><strong>Last Updated:</strong> August 2026</li>
             <li><strong>Support Email:</strong> basit@coderzpark.com</li>
           </ul>
 

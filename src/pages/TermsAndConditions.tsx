@@ -2,7 +2,7 @@ import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
 
 const TermsAndConditions = () => {
-  const lastUpdated = "June 2026";
+  const lastUpdated = "August 2026";
 
   const tocItems = [
     { id: "acceptance", label: "1. Acceptance of Terms" },
@@ -87,7 +87,8 @@ const TermsAndConditions = () => {
             <li>Maintain the security and confidentiality of your login credentials</li>
             <li>Accept responsibility for all activities that occur under your account</li>
             <li>Notify us immediately of any unauthorized use of your account or any other security breach</li>
-            <li>Social Login: You may register and sign in using third-party services like Google+. Authentication is performed using secure JSON Web Tokens (JWT)</li>
+            <li>Direct Registration: You may register directly with your name, email, password, and phone number</li>
+            <li>Social Login: You may register and sign in using third-party services like Google. Authentication is performed using secure JSON Web Tokens (JWT)</li>
           </ul>
         </section>
 
