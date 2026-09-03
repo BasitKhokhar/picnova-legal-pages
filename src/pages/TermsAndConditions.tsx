@@ -2,7 +2,7 @@ import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
 
 const TermsAndConditions = () => {
-  const lastUpdated = "August 2026";
+  const lastUpdated = "September 2026";
 
   const tocItems = [
     { id: "acceptance", label: "1. Acceptance of Terms" },
@@ -70,8 +70,7 @@ const TermsAndConditions = () => {
             To use PicNova, you must:
           </p>
           <ul className="legal-list">
-            <li>Be at least 13 years of age, or the minimum age required in your jurisdiction to consent to use digital services</li>
-            <li>If you are under the age of majority in your jurisdiction, you must have parental or guardian consent to use the App</li>
+            <li>Be at least 18 years of age. PicNova is intended for adult users only and is not available to minors, regardless of parental or guardian consent</li>
             <li>Have the legal capacity to enter into a binding agreement</li>
             <li>Not be barred from receiving services under applicable laws</li>
             <li>Comply with all applicable local, national, and international laws and regulations</li>
@@ -392,7 +391,7 @@ const TermsAndConditions = () => {
         <section id="rewarded-advertising" className="legal-section">
           <h2 className="legal-section-title">12. Advertising</h2>
           <p className="legal-text mb-0">
-            PicNova does not currently display third-party advertisements of any kind, and the App does not use your Advertising ID for ad targeting. If advertising is introduced in a future version of the App, these Terms and our Privacy Policy will be updated to describe it before it takes effect.
+            PicNova displays interstitial (full-screen) advertisements provided by Google AdMob at certain natural transition points in the App, such as when navigating back from an AI generation result or a template screen. Ads are requested as non-personalized only. By using the App, you acknowledge and accept the display of these ads. Full details on the data used to serve ads and how to control it are described in Section 8 of our Privacy Policy.
           </p>
         </section>
 
@@ -500,7 +499,7 @@ const TermsAndConditions = () => {
 
           <h3 className="legal-subsection-title">17.2 Termination by Us</h3>
           <p className="legal-text">
-            We reserve the right to suspend or permanently ban accounts that repeatedly attempt to generate prohibited content. Violation attempts are logged and reviewed. Severe violations, including any attempt to generate content involving or endangering minors, will result in an immediate permanent ban and may be reported to relevant law enforcement and regulatory authorities.
+            Every prompt, and any attached reference image, is automatically screened before generation, and any attempt to generate prohibited content is blocked immediately. We reserve the right to suspend or permanently ban accounts associated with such attempts. Severe violations, including any attempt to generate content involving or endangering minors, may be reported to relevant law enforcement and regulatory authorities as required by law.
           </p>
           <p className="legal-text">
             Additionally, we may terminate or suspend your access to the Service immediately, without prior notice or liability, for any reason, including but not limited to:

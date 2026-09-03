@@ -2,7 +2,7 @@ import LegalNav from "@/components/LegalNav";
 import LegalFooter from "@/components/LegalFooter";
 
 const PrivacyPolicy = () => {
-  const lastUpdated = "August 2026";
+  const lastUpdated = "September 2026";
 
   const tocItems = [
     { id: "introduction", label: "1. Introduction" },
@@ -15,7 +15,7 @@ const PrivacyPolicy = () => {
     { id: "advertising", label: "8. Advertising" },
     { id: "third-party", label: "9. Third-Party Services" },
     { id: "data-security", label: "10. Data Security" },
-    { id: "childrens-privacy", label: "11. Children's Privacy" },
+    { id: "childrens-privacy", label: "11. Age Requirements & Children's Privacy" },
     { id: "user-rights", label: "12. Your Rights & Choices" },
     { id: "international", label: "13. International Data Transfers" },
     { id: "policy-updates", label: "14. Policy Updates" },
@@ -94,9 +94,10 @@ const PrivacyPolicy = () => {
           <ul className="legal-list">
             <li>Push notification token: if you enable notifications, we generate and store a push notification token so we can deliver system and service-related notifications to your device</li>
             <li>Network connectivity status: we detect whether your device is online or offline so the App can function correctly and inform you when a connection is unavailable. This is processed on your device and is not stored on our servers</li>
+            <li>Advertising ID: to serve the interstitial ads described in Section 8, Google AdMob accesses your device's advertising identifier (e.g., the Google Advertising ID). See Section 8 for full details on how this is used</li>
           </ul>
           <p className="legal-text">
-            We do not collect your device model, manufacturer, operating system version, mobile carrier, IP address, advertising identifiers, screen resolution, language settings, or storage and memory statistics.
+            We do not collect your device model, manufacturer, operating system version, mobile carrier, IP address, screen resolution, language settings, or storage and memory statistics.
           </p>
 
           <h3 className="legal-subsection-title">2.3 Account Information (Optional)</h3>
@@ -128,7 +129,6 @@ const PrivacyPolicy = () => {
             To provide our AI features and community template services, we also collect:
           </p>
           <ul className="legal-list">
-            <li>Prompt violation logs (flagged terms, categories, action taken)</li>
             <li>AI generation history (prompt, model used, resolution, timestamp)</li>
             <li>Content reports submitted by users</li>
             <li>Community publish activity (title, description, category of published templates)</li>
@@ -142,10 +142,9 @@ const PrivacyPolicy = () => {
             To ensure the security, integrity, and compliance of our AI image generation services, we implement specific policies regarding prompt inputs:
           </p>
           <ul className="legal-list">
-            <li>We collect and store every prompt entered by users for safety review and content moderation purposes.</li>
-            <li>Prompts that are flagged by our safety filter are logged in our database, including the flagged terms, violation category, user ID, and timestamp.</li>
-            <li>This data is retained for safety audit purposes and may be reviewed by our moderation team.</li>
-            <li>Clean prompts (not flagged) are stored with the generated image record for generation history purposes.</li>
+            <li>Every prompt you submit is checked in real time by an automated moderation system before an image is generated.</li>
+            <li>Prompts that pass moderation are stored together with the generated image record for your generation history.</li>
+            <li>Prompts that are flagged or blocked by moderation are rejected immediately and are not stored in our database. A record of the block event (violation category and timestamp) may appear temporarily in our operational server logs, used only to monitor service health and abuse patterns, and is not retained in a queryable, user-linked audit table.</li>
           </ul>
         </section>
 
@@ -259,7 +258,6 @@ const PrivacyPolicy = () => {
           </p>
           <ul className="legal-list">
             <li>All personal data, including generation history, prompt logs, and published community content, will be permanently deleted within 30 days.</li>
-            <li>Prompt violation logs may be retained for up to 90 days for safety and legal compliance purposes.</li>
             <li>Anonymized analytics data may be retained indefinitely for aggregate statistical analysis.</li>
             <li>Backup copies are maintained for disaster recovery purposes and are purged within 90 days of primary data deletion.</li>
           </ul>
@@ -274,10 +272,25 @@ const PrivacyPolicy = () => {
         <section id="advertising" className="legal-section">
           <h2 className="legal-section-title">8. Advertising</h2>
           <p className="legal-text">
-            PicNova does not display third-party advertisements. We do not collect or use your Advertising ID (such as the Google Advertising ID) for advertising or ad-targeting purposes, and we do not share your data with advertising networks.
+            PicNova displays advertisements provided by Google AdMob, a service operated by Google LLC, to support the free features of the App.
           </p>
+
+          <h3 className="legal-subsection-title">8.1 Type of Ads Shown</h3>
+          <p className="legal-text">
+            We only show interstitial (full-screen) ads, and only at natural transition points, such as when you navigate back from an AI generation result or a template screen. PicNova does not use banner ads or rewarded ads. If no ad is available to show, the App continues normally without interruption.
+          </p>
+
+          <h3 className="legal-subsection-title">8.2 Data Used for Advertising</h3>
+          <ul className="legal-list">
+            <li>To request and display ads, Google AdMob accesses your device's advertising identifier (such as the Google Advertising ID).</li>
+            <li>We configure ad requests as non-personalized ads only, meaning ads are not selected based on your interests, app usage history, or ad history.</li>
+            <li>Google AdMob and its partners may still process limited technical information (such as general location derived from IP address, device type, and ad interaction data) to serve contextual ads, measure ad performance, and detect invalid traffic, consistent with Google's own advertising and privacy policies.</li>
+            <li>We do not share your PicNova account information, images, prompts, or any other personal data described in Section 2 with Google AdMob for advertising purposes.</li>
+          </ul>
+
+          <h3 className="legal-subsection-title">8.3 Your Controls</h3>
           <p className="legal-text mb-0">
-            If we introduce advertising in a future version of the App, we will update this Privacy Policy and the Google Play Data safety section before doing so, and we will describe what data is collected and how you can control it.
+            You can reset your device's advertising identifier or opt out of ads personalization at any time from your device settings (on Android: Settings &gt; Privacy &gt; Ads, or Settings &gt; Google &gt; Ads). For more information about how Google collects and uses data through AdMob, see Google's <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">How Google uses information from sites or apps that use our services</a>.
           </p>
         </section>
 
@@ -310,9 +323,14 @@ const PrivacyPolicy = () => {
             <li>All data transfers to and from our cloud infrastructure and third-party AI APIs are encrypted using industry-standard TLS encryption.</li>
           </ul>
 
-          <h3 className="legal-subsection-title">9.5 Payments and Monetization</h3>
+          <h3 className="legal-subsection-title">9.5 Advertising</h3>
+          <ul className="legal-list mb-0">
+            <li><strong>Google AdMob:</strong> Used to display the interstitial ads described in Section 8. AdMob accesses your device's advertising identifier to serve non-personalized ads and is governed by Google's Privacy Policy.</li>
+          </ul>
+
+          <h3 className="legal-subsection-title">9.6 Payments and Monetization</h3>
           <p className="legal-text mb-0">
-            PicNova currently operates on a free, credit-based model and does not offer in-app purchases or paid subscriptions. We do not process payments and do not collect or store any payment or financial information. PicNova also does not display third-party advertisements. If paid features or advertising are introduced in the future, this Privacy Policy and the Google Play Data safety section will be updated accordingly before those features launch.
+            PicNova currently operates on a free, credit-based model and does not offer in-app purchases or paid subscriptions. We do not process payments and do not collect or store any payment or financial information. If paid features are introduced in the future, this Privacy Policy and the Google Play Data safety section will be updated accordingly before those features launch.
           </p>
         </section>
 
@@ -347,36 +365,28 @@ const PrivacyPolicy = () => {
           </div>
         </section>
 
-        {/* Section 11: Children's Privacy */}
+        {/* Section 11: Age Requirements & Children's Privacy */}
         <section id="childrens-privacy" className="legal-section">
-          <h2 className="legal-section-title">11. Children's Privacy</h2>
+          <h2 className="legal-section-title">11. Age Requirements & Children's Privacy</h2>
           <p className="legal-text">
-            Protecting the privacy of children is especially important to us. PicNova is designed for general audiences and is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction).
+            PicNova is intended solely for adult users. You must be at least 18 years of age to download, register for, or use the App. PicNova is not directed at, marketed to, or intended for use by children or teenagers under 18, and we do not knowingly collect personal information from anyone under that age.
           </p>
 
-          <h3 className="legal-subsection-title">11.1 COPPA Compliance</h3>
-          <p className="legal-text">
-            In compliance with the Children's Online Privacy Protection Act (COPPA) and similar international regulations:
-          </p>
+          <h3 className="legal-subsection-title">11.1 No Access for Minors</h3>
           <ul className="legal-list">
-            <li>We do not knowingly collect personal information from children under 13 years of age</li>
-            <li>We do not knowingly allow children under 13 to register for accounts or use features that require personal information</li>
-            <li>We do not knowingly use or disclose personal information from children under 13 for behavioral targeting or advertising purposes</li>
+            <li>The App and its features are not designed or intended for use by anyone under 18 years of age, regardless of parental or guardian consent</li>
+            <li>We do not knowingly collect, use, or disclose personal information from anyone under 18</li>
+            <li>If we become aware that we have collected personal information from a user under 18, we will promptly delete that information and terminate the associated account</li>
           </ul>
 
-          <h3 className="legal-subsection-title">11.2 Parental Rights and Controls</h3>
+          <h3 className="legal-subsection-title">11.2 Parental Notice</h3>
           <p className="legal-text">
-            If you are a parent or guardian and believe that your child under 13 has provided personal information to PicNova, please contact us immediately at basit@coderzpark.com. Upon verification, we will:
+            If you are a parent or guardian and believe a minor in your care has created an account or provided personal information to PicNova in violation of this policy, please contact us immediately at basit@coderzpark.com so we can investigate and remove the account and any associated data.
           </p>
-          <ul className="legal-list">
-            <li>Promptly delete any personal information associated with the child's use of our services</li>
-            <li>Provide you with details about what information was collected, if any</li>
-            <li>Take appropriate measures to prevent future collection of children's information</li>
-          </ul>
 
-          <h3 className="legal-subsection-title">11.3 Age Verification</h3>
+          <h3 className="legal-subsection-title">11.3 Age Eligibility Confirmation</h3>
           <p className="legal-text">
-            We may implement age verification mechanisms for certain features. Users who indicate they are under the minimum required age will be prevented from accessing age-restricted features and their information will not be retained.
+            You confirm that you meet the 18+ age requirement when you agree to our Terms and Conditions and this Privacy Policy during account registration. We do not currently operate a separate document-based age verification process; eligibility relies on this affirmative confirmation at signup.
           </p>
         </section>
 
