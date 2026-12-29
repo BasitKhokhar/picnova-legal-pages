@@ -29,7 +29,7 @@ const LegalFooter = () => {
         </Link>
       </div>
       <p className="legal-footer-text">
-        © {currentYear} PicNova • CoderzPark • Basit Khokhar
+        © {currentYear} PicNova • CoderzPark
       </p>
     </footer>
   );

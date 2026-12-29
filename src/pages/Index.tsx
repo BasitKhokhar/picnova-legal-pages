@@ -110,7 +110,7 @@ const Index = () => {
               <span className="text-sm font-medium text-foreground">PicNova</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} PicNova • CoderzPark • Basit Khokhar
+              © {new Date().getFullYear()} PicNova • CoderzPark
             </p>
           </div>
         </div>
